@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sruthi Chebrolu portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a cloud, DevOps and QA engineer. It opens with a green band where a list of career results runs like a pre-release check and each line resolves to PASS, followed by featured projects, a dated work timeline, skills, certifications and contact links. Also called a developer portfolio or personal website.">
+<meta name="description" content="Venkata Sai Sruthi Chebrolu: cloud, DevOps and QA engineer. Projects, experience and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#e8f3ed);--soft:light-dark(#4a4f57,#a9bdb2);--line:light-dark(#dfe5e2,#1d3328);--mist:light-dark(#eafaf2,#0d2219);--sig:#00a862;--sigink:light-dark(#00804a,#3fd68f);--band:light-dark(#00a862,#0a3d26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--sigink);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--band);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:18px}
+nav ul{display:flex;gap:clamp(12px,3vw,28px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;padding:10px 0;display:inline-block}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <b>Sruthi Chebrolu</b>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--band);color:#fff;padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.02em}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:34ch;margin:22px 0 30px;color:#eafff4}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.cta a:first-child{background:#fff;color:#065c38}
+.cta a:hover{background:#0b0b10;border-color:#0b0b10;color:#fff}
+.run{background:#06140d;color:#d9f5e6;border-radius:18px;padding:clamp(18px,3vw,30px);font:14px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.run header{display:flex;justify-content:space-between;gap:12px;color:#7fbf9d;margin-bottom:16px;flex-wrap:wrap}
+.run ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.run li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid #15301f}
+.run li:last-child{border:0;padding:0}
+.st{font-weight:700;color:#3fe39a;min-width:5ch;text-align:end}
+.st.wait{color:#f3c64b}
+.run footer{margin-top:18px;color:#7fbf9d}
+.run footer strong{color:#3fe39a}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Venkata Sai Sruthi Chebrolu</h1>
+      <p>Cloud, DevOps and QA engineer. I make sure infrastructure, pipelines and applications work correctly and securely before they reach production.</p>
+      <div class="cta">
+        <a href="#projects">See my projects</a>
+        <a href="https://www.linkedin.com/in/venkata10">LinkedIn profile</a>
+      </div>
+    </div>
+    <div class="run" role="region" aria-label="Career highlights shown as a pre-release check">
+      <header><span>pre-release check: career.yml</span><span id="clock">5 checks</span></header>
+      <ol id="checks">
+        <li><span>165+ AWS accounts governed with SCPs and tag policies</span><span class="st">PASS</span></li>
+        <li><span>300+ UI tests migrated to Playwright, runs 60% faster</span><span class="st">PASS</span></li>
+        <li><span>Quality-gated CI/CD cut manual release effort by 90%</span><span class="st">PASS</span></li>
+        <li><span>3+ years across cloud, DevOps and test automation</span><span class="st">PASS</span></li>
+        <li><span>AWS Solutions Architect, CKA and Terraform certified</span><span class="st">PASS</span></li>
+      </ol>
+      <footer id="result"><strong>5 passed</strong>, 0 failed. Ready for production.</footer>
+    </div>
+  </div>
+</header>
+
+<style>
+.proj{display:grid;gap:0}
+.proj article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:clamp(16px,3vw,40px);padding:28px 0;border-top:1px solid var(--line);align-items:start}
+.proj article:last-child{border-bottom:1px solid var(--line)}
+.proj h3{font-size:clamp(20px,2.2vw,24px)}
+.proj .what{color:var(--soft);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding:0;list-style:none}
+.tags li{background:var(--mist);color:var(--sigink);font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px}
+.proj a.repo{font-weight:600;color:var(--sigink);text-underline-offset:4px;white-space:nowrap;display:inline-block;padding:8px 0}
+@media(max-width:760px){.proj article{grid-template-columns:minmax(0,1fr);gap:10px}}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="proj" id="projList"></div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;display:grid}
+.tl li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:22px 0;border-top:1px solid var(--line)}
+.tl time{color:var(--soft);font-size:15px;padding-top:3px}
+.tl h3{font-size:20px}
+.tl .org{color:var(--sigink);font-weight:500;margin:4px 0 8px}
+.tl p{margin:0;color:var(--soft);max-width:68ch}
+.tl li.now time{color:var(--sigink);font-weight:600}
+@media(max-width:640px){.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="tl" id="jobs"></ol>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(20px,3vw,36px)}
+.skills h3{font-size:18px;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--sig)}
+.skills p{margin:0;color:var(--soft)}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(20px,3vw,36px);margin-top:clamp(40px,6vw,64px);background:var(--mist);border-radius:20px;padding:clamp(20px,3vw,36px)}
+.creds h3{font-size:18px;margin-bottom:10px}
+.creds ul{margin:0;padding-left:18px}
+.creds li{margin-bottom:6px}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills" id="skillGrid"></div>
+    <div class="creds">
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>AWS Certified Solutions Architect (Associate)</li>
+          <li>Certified Kubernetes Administrator (CKA)</li>
+          <li>HashiCorp Certified Terraform Associate</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>M.S., Information Technology and Management, The University of Texas at Dallas, 2024</li>
+          <li>B.E., Electronics and Communication Engineering, CBIT Hyderabad, 2021</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--band);color:#fff;border:0}
+#contact p{font-size:clamp(18px,2vw,22px);max-width:40ch;margin:0 0 28px;color:#eafff4}
+#contact .cta a{border-color:#fff}
+.mail{display:block;margin-top:18px;color:#eafff4;font-size:15px}
+footer.site{padding:24px 0;color:var(--soft);font-size:14px}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>I'm open to cloud, DevOps and QA engineering roles. The fastest way to reach me is email or LinkedIn.</p>
+    <div class="cta">
+      <a href="mailto:chvsaisruthi@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/venkata10">LinkedIn</a>
+      <a href="https://github.com/SruthiChebrolu">GitHub</a>
+    </div>
+    <span class="mail">chvsaisruthi@gmail.com · Plano, Texas</span>
+  </div>
+</section>
+<footer class="site"><div class="wrap">Built by Sruthi Chebrolu, hosted on GitHub Pages.</div></footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gh = 'https://github.com/SruthiChebrolu/';
+
+const projects = [
+  {name:'AWS Guardrail Validator', repo:'aws-guardrail-validator',
+   what:'Checks IAM MFA, access key age, required tags, Service Control Policies and Security Hub findings across AWS accounts. Exits non-zero so a CI pipeline can block a release when a guardrail breaks.',
+   tags:['Python','boto3','pytest','AWS Organizations']},
+  {name:'Playwright Test Framework', repo:'playwright-test-framework',
+   what:'Cross-browser end-to-end suite with the Page Object Model, custom fixtures, data-driven cases and axe-core accessibility audits, running in parallel in GitHub Actions.',
+   tags:['Playwright','TypeScript','axe-core','GitHub Actions']},
+  {name:'EKS Observability Stack', repo:'terraform-eks-observability',
+   what:'Terraform for an EKS cluster with Prometheus, Grafana, Alertmanager and an OpenTelemetry Collector. Required cost tags are enforced in code and every change is validated and scanned in CI.',
+   tags:['Terraform','EKS','Helm','OpenTelemetry']},
+  {name:'Linux Ring Buffer Driver', repo:'linux-ringbuf-driver',
+   what:'A loadable Linux kernel module that creates a character device backed by a ring buffer, with blocking and non-blocking I/O, poll and ioctl. CI builds it, loads it into a real kernel and runs user-space tests.',
+   tags:['C','Linux kernel','Device drivers']},
+  {name:'Telematics Gateway', repo:'telematics-gateway',
+   what:'A C++ UDP gateway that decodes binary vehicle telemetry over Ethernet, rejects corrupted frames with CRC-16 and detects lost, duplicate and reordered packets. Tested with sanitizers on GCC and Clang.',
+   tags:['C++20','Linux sockets','CMake']},
+  {name:'Orders API with Kafka', repo:'spring-kafka-orders-api',
+   what:'Secure REST API with JWT authentication and role-based access. New orders are published to Kafka and confirmed asynchronously, with an embedded-Kafka integration test.',
+   tags:['Java 21','Spring Boot','Kafka','JWT and RBAC']},
+];
+document.getElementById('projList').innerHTML = projects.map(p => `
+  <article>
+    <h3>${esc(p.name)}</h3>
+    <div><p class="what">${esc(p.what)}</p><ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
+    <a class="repo" href="${gh + esc(p.repo)}">View code on GitHub</a>
+  </article>`).join('');
+
+const jobs = [
+  {when:'Dec 2025 to now', now:true, title:'Software Developer', org:'L&T Technology Services',
+   text:'Led a security monitoring platform rollout for Nokia across 200+ network endpoints on Kubernetes, with centralized logging that cut mean time to detect by 40%. Built Jenkins CI/CD with SonarQube and Trivy quality gates and automated rollback, cutting manual release effort by 90%. Built and validated a camera-and-projector inspection system for Parker that checks parts against CAD drawings and catches parts only 0.06 inches out of spec. Built real-time verification of medical device kit assembly with a YOLO11 model for 17 components and OCR that checks part numbers and revisions on labels.'},
+  {when:'Aug 2024 to Dec 2025', title:'Software Developer', org:'Nemo IT Solutions',
+   text:'Migrated 300+ Selenium tests to Playwright, 60% faster. Designed manual and automated test cases for Vue.js, Nuxt.js and Quasar apps and tracked defects to closure in Jira.'},
+  {when:'Aug 2021 to Jan 2023', title:'Cloud & DevOps Engineer', org:'MassMutual',
+   text:'Managed 165+ AWS accounts with Terraform, enforced SCP and tagging guardrails with zero critical compliance findings, and cut cloud spend by $150K a year.'},
+];
+document.getElementById('jobs').innerHTML = jobs.map(j => `
+  <li class="${j.now ? 'now' : ''}">
+    <time>${esc(j.when)}</time>
+    <div><h3>${esc(j.title)}</h3><p class="org">${esc(j.org)}</p><p>${esc(j.text)}</p></div>
+  </li>`).join('');
+
+const skills = [
+  ['Cloud and infrastructure', 'AWS (Organizations, IAM, EKS, ECS, Lambda, VPC), Azure, Terraform, AWS CDK, Kubernetes, Docker'],
+  ['Testing and quality', 'Playwright, Selenium, Jest, JMeter, k6, test plans, regression, UI and accessibility testing'],
+  ['CI/CD and delivery', 'Jenkins, GitHub Actions, Azure DevOps, SonarQube, Trivy, Git, Agile and Scrum'],
+  ['Languages', 'Python, Java, C, C++, TypeScript, SQL, Bash'],
+  ['Observability and security', 'Prometheus, Grafana, OpenTelemetry, CloudWatch, Datadog, GuardDuty, Security Hub'],
+  ['Data and messaging', 'PostgreSQL, DynamoDB, S3, Glue, Athena, Kafka'],
+];
+document.getElementById('skillGrid').innerHTML = skills.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('');
+
+// One orchestrated moment: the checks resolve one by one on load.
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const states = [...document.querySelectorAll('#checks .st')];
+const result = document.getElementById('result');
+if (!reduce) {
+  states.forEach(s => { s.textContent = '...'; s.classList.add('wait'); });
+  result.style.visibility = 'hidden';
+  states.forEach((s, i) => setTimeout(() => {
+    s.textContent = 'PASS'; s.classList.remove('wait');
+    if (i === states.length - 1) result.style.visibility = 'visible';
+  }, 500 + i * 420));
+}
+}
+</script>
+</body>
+</html>
