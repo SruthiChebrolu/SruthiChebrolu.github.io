@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sruthi Chebrolu portfolio</title>
 <meta name="claude:search" content="A one-page personal portfolio for a cloud, DevOps and QA engineer. It opens with a green band where a list of career results runs like a pre-release check and each line resolves to PASS, followed by featured projects, a dated work timeline, skills, certifications and contact links. Also called a developer portfolio or personal website.">
-<meta name="description" content="Venkata Sai Sruthi Chebrolu: cloud, DevOps and QA engineer. Projects, experience and contact.">
+<meta name="description" content="Venkata Sai Sruthi Chebrolu: software engineer for Java, AWS, Kubernetes and CI/CD. Projects, experience and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
@@ -69,7 +69,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
   <div class="wrap">
     <div>
       <h1>Venkata Sai Sruthi Chebrolu</h1>
-      <p>Cloud, DevOps and QA engineer. I make sure infrastructure, pipelines and applications work correctly and securely before they reach production.</p>
+      <p>Senior software engineer with 5+ years building distributed systems on AWS with Java, Spring Boot, Kafka, OAuth 2.0, JWT and RBAC, and running Kubernetes (EKS) at 99.95% uptime with OpenTelemetry, OpenSearch and Datadog.</p>
       <div class="cta">
         <a href="#projects">See my projects</a>
         <a href="https://www.linkedin.com/in/venkata10">LinkedIn profile</a>
@@ -78,10 +78,10 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
     <div class="run" role="region" aria-label="Career highlights shown as a pre-release check">
       <header><span>pre-release check: career.yml</span><span id="clock">5 checks</span></header>
       <ol id="checks">
-        <li><span>165+ AWS accounts governed with SCPs and tag policies</span><span class="st">PASS</span></li>
-        <li><span>300+ UI tests migrated to Playwright, runs 60% faster</span><span class="st">PASS</span></li>
-        <li><span>Quality-gated CI/CD cut manual release effort by 90%</span><span class="st">PASS</span></li>
-        <li><span>3+ years across cloud, DevOps and test automation</span><span class="st">PASS</span></li>
+        <li><span>25+ microservices on Kubernetes (EKS) at 99.95% uptime</span><span class="st">PASS</span></li>
+        <li><span>165+ AWS accounts managed with Terraform and Ansible</span><span class="st">PASS</span></li>
+        <li><span>Jenkins CI/CD with quality gates cut manual deployment effort by 90%</span><span class="st">PASS</span></li>
+        <li><span>5+ years across Java, cloud and DevOps engineering</span><span class="st">PASS</span></li>
         <li><span>AWS Solutions Architect, CKA and Terraform certified</span><span class="st">PASS</span></li>
       </ol>
       <footer id="result"><strong>5 passed</strong>, 0 failed. Ready for production.</footer>
@@ -211,12 +211,14 @@ document.getElementById('projList').innerHTML = projects.map(p => `
   </article>`).join('');
 
 const jobs = [
-  {when:'Dec 2025 to now', now:true, title:'Software Developer', org:'L&T Technology Services',
-   text:'Led a security monitoring platform rollout for Nokia across 200+ network endpoints on Kubernetes, with centralized logging that cut mean time to detect by 40%. Built Jenkins CI/CD with SonarQube and Trivy quality gates and automated rollback, cutting manual release effort by 90%. Built and validated a camera-and-projector inspection system for Parker that checks parts against CAD drawings and catches parts only 0.06 inches out of spec. Built real-time verification of medical device kit assembly with a YOLO11 model for 17 components and OCR that checks part numbers and revisions on labels.'},
-  {when:'Aug 2024 to Dec 2025', title:'Software Developer', org:'Nemo IT Solutions',
-   text:'Migrated 300+ Selenium tests to Playwright, 60% faster. Designed manual and automated test cases for Vue.js, Nuxt.js and Quasar apps and tracked defects to closure in Jira.'},
-  {when:'Aug 2021 to Jan 2023', title:'Cloud & DevOps Engineer', org:'MassMutual',
-   text:'Managed 165+ AWS accounts with Terraform, enforced SCP and tagging guardrails with zero critical compliance findings, and cut cloud spend by $150K a year.'},
+  {when:'Dec 2025 to now', now:true, title:'Software Developer', org:'L&T Technology Services, Plano, TX',
+   text:'Led deployment of an enterprise endpoint security platform with real-time monitoring across 200+ endpoints, and operated Kubernetes clusters across 12 namespaces at 99.9% uptime. Integrated SNMPv3 and Syslog logging pipelines, cutting mean time to detect by 40%. Built Jenkins Multibranch Pipeline-as-Code CI/CD with Maven, SonarQube and Trivy, cutting manual deployment effort by 90%, with build-once, deploy-anywhere releases to Tomcat and AWS EC2 and instant rollback. Designed a Python REST API and React UI around an OpenCV inspection pipeline with closed-loop calibration that corrects measurement drift automatically.'},
+  {when:'Aug 2024 to Dec 2025', title:'Software Developer', org:'Nemo IT Solutions, Richardson, TX',
+   text:'Built 5 full-stack applications with Java Spring Boot, .NET REST APIs, Python and React.js for 10K+ monthly active users, secured with OAuth 2.0, JWT and RBAC. Engineered Kafka event streaming between microservices on AWS. Designed Docker-based CI/CD that cut deployment cycles from 2 days to 4 hours, and migrated 300+ tests from Selenium to Playwright, 60% faster.'},
+  {when:'Aug 2021 to Jan 2023', title:'Cloud & DevOps Engineer', org:'MassMutual, Hyderabad, India',
+   text:'Orchestrated 25+ containerized microservices on Kubernetes (EKS) at 99.95% uptime and owned CI/CD for 8 Java microservices, shipping 30+ releases a month. Instrumented services with OpenTelemetry and built Datadog and OpenSearch dashboards. Managed 165+ AWS accounts with Terraform and Ansible, cut provisioning time by 50% and incident response by 30%, and wrote multi-AZ disaster-recovery runbooks that cut RTO by 25%.'},
+  {when:'Jan 2020 to Jul 2021', title:'Software Developer', org:'TechEra IT, Hyderabad, India',
+   text:'Architected a real-time inference pipeline for 500+ concurrent requests using REST APIs, MySQL and DynamoDB, and developed an AI chatbot (DNN, NLP) handling 5K+ daily queries at 92% intent recognition accuracy.'},
 ];
 document.getElementById('jobs').innerHTML = jobs.map(j => `
   <li class="${j.now ? 'now' : ''}">
@@ -225,12 +227,12 @@ document.getElementById('jobs').innerHTML = jobs.map(j => `
   </li>`).join('');
 
 const skills = [
-  ['Cloud and infrastructure', 'AWS (Organizations, IAM, EKS, ECS, Lambda, VPC), Azure, Terraform, AWS CDK, Kubernetes, Docker'],
-  ['Testing and quality', 'Playwright, Selenium, Jest, JMeter, k6, test plans, regression, UI and accessibility testing'],
-  ['CI/CD and delivery', 'Jenkins, GitHub Actions, Azure DevOps, SonarQube, Trivy, Git, Agile and Scrum'],
-  ['Languages', 'Python, Java, C, C++, TypeScript, SQL, Bash'],
-  ['Observability and security', 'Prometheus, Grafana, OpenTelemetry, CloudWatch, Datadog, GuardDuty, Security Hub'],
-  ['Data and messaging', 'PostgreSQL, DynamoDB, S3, Glue, Athena, Kafka'],
+  ['Languages and frameworks', 'Java, Spring Boot, .NET (C#), Python, TypeScript, React.js, SQL, OpenCV'],
+  ['APIs and databases', 'RESTful APIs, microservices, Kafka, OAuth 2.0, JWT, RBAC, MySQL, DynamoDB'],
+  ['Cloud and containers', 'AWS (EKS, EC2, Lambda, IAM, S3), Kubernetes, Docker, Terraform, AWS CDK, Ansible'],
+  ['Observability', 'OpenTelemetry, OpenSearch, Datadog, Prometheus, Grafana, CloudWatch, New Relic, PagerDuty, Syslog'],
+  ['Delivery', 'CI/CD, Jenkins, GitHub Actions, SonarQube, Trivy, Playwright, Git'],
+  ['Awards', 'Cloud FinOps Spot Award (MassMutual), Engineering Excellence Award (L&T), cloud automation hackathon winner'],
 ];
 document.getElementById('skillGrid').innerHTML = skills.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('');
 
